@@ -1,23 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Frog Click Animation</title>
-    <style>
-        .frog {
-            width: 100px;
-            height: auto;
-            transition: transform 0.2s;
-        }
-
-        .frog:active {
-            transform: scale(1.2);
-        }
-    </style>
+    <title>El Gustavin Simulator Life</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <img src="frog.png" alt="Frog" class="frog" onclick="this.classList.toggle('active')">
+    <div class="container">
+        <!-- Contador de dólares -->
+        <div class="dollar-counter">
+            <h2>💵 Dinero</h2>
+            <p id="dollarCount">$0</p>
+        </div>
+
+        <!-- Título del juego -->
+        <h1 class="game-title">El Gustavin Simulator Life</h1>
+
+        <!-- Área del muñeco clickeable -->
+        <div class="character-container">
+            <div id="gustavo" class="gustavo" onclick="clickGustavin()">
+                🐸
+            </div>
+            <p class="click-text">¡Haz clic en Gustavo!</p>
+        </div>
+
+        <!-- Información de ganancias -->
+        <div class="info-box">
+            <p>Ganas <strong>$1</strong> por cada clic</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
