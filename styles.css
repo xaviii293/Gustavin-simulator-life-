@@ -1,45 +1,33 @@
 .game-container {
-    width: 100%;
-    height: 100vh;
     display: flex;
+    justify-content: space-around;
     align-items: center;
-    justify-content: center;
-    background-color: #f0f0f0;
-    position: relative;
+    flex-wrap: wrap;
+    animation: fadeIn 0.5s;
 }
 
-.dollar-counter {
-    position: absolute;
-    top: 20px;
-    right: 20px;
-    font-size: 24px;
-    color: green;
-    font-weight: bold;
+h1 {
+    font-family: 'Arial', sans-serif;
+    color: #4A90E2;
 }
 
-.gustavo {
-    width: 100px;
-    height: auto;
-    position: relative;
-    transition: transform 0.2s;
+.button {
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
 }
 
-.gustavo:hover {
-    transform: scale(1.1);
-}
-
-.visual-effect {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(255, 255, 255, 0.5);
-    animation: fadeIn 2s infinite;
+.button:hover {
+    background-color: #45a049;
 }
 
 @keyframes fadeIn {
-    0% { opacity: 0; }
-    50% { opacity: 1; }
-    100% { opacity: 0; }
+    from { opacity: 0; }
+    to { opacity: 1; }
 }
