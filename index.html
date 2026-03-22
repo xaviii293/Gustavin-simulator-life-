@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Gustavin Simulator Life</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            position: relative;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        #dollar-counter {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 20px;
+            background-color: #fff;
+            border: 1px solid #ccc;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        #gustavo {
+            cursor: pointer;
+            width: 100px;
+            height: auto;
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            transition: transform 0.2s;
+        }
+        #gustavo:hover {
+            transform: scale(1.1) translateX(-50%);
+        }
+    </style>
+</head>
+<body>
+    <div id="dollar-counter">$0</div>
+    <img id="gustavo" src="gustavo.png" alt="Gustavo the character" onclick="incrementDollar()">
+    <script>
+        let dollars = 0;
+        function incrementDollar() {
+            dollars++;
+            document.getElementById('dollar-counter').innerText = '$' + dollars;
+        }
+    </script>
+</body>
+</html>
